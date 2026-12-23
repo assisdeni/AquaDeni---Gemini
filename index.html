@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaDeni</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1e88e5">
+</head>
+<body>
+    <main>
+    <h1>💧 AquaDeni</h1>
+    <p>Seu companheiro de hidratação!</p>
+    
+    <section id="meta">
+        <h2>Meta do dia</h2>
+        <div class="controle-meta">
+            <label for="inputMeta">Sua meta (copos):</label>
+            <input type="number" id="inputMeta" min="1" max="50" value="8">
+        </div>
+        <div class="barra-progresso">
+            <div id="preenchimentoBarra"></div>
+        </div>
+        <p id="textoProgresso">0 / 8 copos (0%)</p>
+
+    <section id="agua">
+        <h3>Água</h3>
+        <button id="btnRegistrar">Registrar consumo</button>
+        <p>Você consumiu <span id="coposConsumidos">0</span> copos hoje.</p>
+    </section>
+    </main>
+
+<script src="script.js"></script>    
+
+</body>
+</html>

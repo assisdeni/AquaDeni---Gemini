@@ -1,0 +1,84 @@
+/* Configura o fundo da página com um degradê azul suave, define a fonte padrão do sistema, remove a margem externa do navegador e dá um respiro interno */
+body {
+    background: linear-gradient(180deg, #eaf4ff, #f2f9ff);
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 16px;
+}
+
+/* Centraliza o conteúdo principal na tela, limita a largura máxima a 500px (bom para celular e desktop) e adiciona espaçamento interno */
+main {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* Centraliza e dá destaque ao título principal "AquaDeni" */
+h1 {
+    font-size: 32px;
+    margin: 0 0 6px;
+    text-align: center;
+    color: #0d47a1;
+}
+
+/* Centraliza apenas o subtítulo (parágrafo direto dentro de main) com um tom suave e espaçamento inferior */
+main > p {
+    text-align: center;
+    color: #475569;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+/* Define a cor do texto dos parágrafos e o espaçamento entre as linhas para facilitar a leitura */
+p {
+    color: #1e2a3b;
+    line-height: 1.4;
+}
+
+/* Aplica o mesmo visual de cartão branco com cantos arredondados e sombra suave tanto para a seção "Meta" quanto para "Água" */
+#meta, #agua {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(30, 50, 90, 0.08);
+    margin: 24px auto;
+}
+
+/* Remove o espaço extra no topo dos títulos dentro dos cartões para deixá-los bem alinhados */
+#meta h2, #agua h3 {
+    margin-top: 0;
+}
+
+/* Centraliza o conteúdo dentro do cartão de água */
+#agua {
+    text-align: center;
+}
+
+/* Dá mais destaque ao número de copos consumidos */
+#coposConsumidos {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e88e5;
+}
+
+/* Coloca o texto "Sua meta (copos):" e o campo numérico lado a lado, alinhados verticalmente e afastados nas extremidades */
+.controle-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+/* Estiliza o campo onde você digita a meta: largura fixa, borda suave, texto centralizado e fonte de 16px (evita zoom automático no celular) */
+#inputMeta {
+    width: 72px;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    text-align: center;
+    color: #1e2a3b;
+}
+
+/* Cria o "trilho" cinza de fundo da barra de progresso, com formato de pílula e bordas que cortam qualquer
